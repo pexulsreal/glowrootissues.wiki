@@ -1,1 +1,1 @@
-hi
+Make sure to join the discord server! https://discord.gg/7fDQYHmTam
