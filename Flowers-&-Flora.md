@@ -1,1 +1,1 @@
-unedited
+Within the Glowroot Caves, there are tons of new plant-life blocks and flowers that spawn naturally. The main attraction is Glowroot Vines, a new block that hangs from the ceiling.
