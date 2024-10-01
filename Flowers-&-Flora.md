@@ -16,5 +16,8 @@ Every flora-type block, (including everything that was mentioned above,) while b
 
 ![fllowervalues](https://github.com/user-attachments/assets/ebff76da-b851-4ad8-a52c-3b822762a059)
 
- Once a node reaches a power level of 15, it will automatically deplete the amount back to 0, (or more, considering the amount of node-power inputted,) and output 1 **Chrysoprase Crystal** as previously mentioned, along with outputting **1 xp orb**.
+ Once a node reaches a node-power level of 15, it will automatically deplete the amount back to 0, (or more, considering the amount of node-power inputted,) and output 1 **Chrysoprase Crystal** as previously mentioned, along with outputting **1 xp orb**.
+
+Each flower/flora block have different generational values. Some flowers and floral blocks generate much more often than others, highly dependent on their node-power. Blocks with less node power generate more commonly than those with higher node-power.
+
 
