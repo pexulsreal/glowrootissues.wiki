@@ -14,5 +14,7 @@ Every flora-type block, (including everything that was mentioned above,) while b
 **2. Node Power of two:** Glowroot Daisy, Glowroot Cattails, Glowroot Rose, Glowshrooms, Glowroot Dandelions, Glowroot Paeonia, Glowroot Allium.
 **3. Node Power of three:** Glowroot Flower, Glowroot Bulb, Glowroot Leaves.
 
+![fllowervalues](https://github.com/user-attachments/assets/ebff76da-b851-4ad8-a52c-3b822762a059)
+
  Once a node reaches a power level of 15, it will automatically deplete the amount back to 0, (or more, considering the amount of node-power inputted,) and output 1 **Chrysoprase Crystal** as previously mentioned, along with outputting **1 xp orb**.
 
