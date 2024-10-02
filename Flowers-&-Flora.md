@@ -22,5 +22,5 @@ Each flower/flora block have different generational values. Some flowers and flo
 
 Every flora block emits light, but those with higher node-power usually tend to emit more light.
 
-The Glowroot Bulb can be used to also craft Glowroot Alarms (.)
+The Glowroot Bulb can be used to also craft Glowroot Alarms (.) Glowshrooms can be crafted into their full-block variants by putting 9 in a crafting table. The full Glowshroom blocks can be used to create Unpure Glowroot Stone for mod progression (.) , or to create Growth filled emitter flasks, (.)
 
