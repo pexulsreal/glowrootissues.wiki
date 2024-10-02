@@ -20,4 +20,7 @@ Every flora-type block, (including everything that was mentioned above,) while b
 
 Each flower/flora block have different generational values. Some flowers and floral blocks generate much more often than others, highly dependent on their node-power. Blocks with less node power generate more commonly than those with higher node-power.
 
+Every flora block emits light, but those with higher node-power usually tend to emit more light.
+
+The Glowroot Bulb can be used to also craft Glowroot Alarms (.)
 
