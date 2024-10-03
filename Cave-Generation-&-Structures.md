@@ -8,7 +8,7 @@ If mining underground nearby a Glowroot cave biome, you’ll be able to determin
 
 When entering the actual biome, the music’s ambient sounds will automatically play, offering a eerie contrast to the brightness of the cave itself. 
 
-In more large open areas of the biome, you’ll be able to come across glowrooted stone, a copy of glowroot stone with light green chrysoprase lined across the top to make it glow. Walking on top of it will emit glow particles. You’ll also start to find most of the mod’s flora start to generate commonly in open areas.
+In more large open areas of the biome, you’ll be able to come across glowrooted stone, a copy of glowroot stone with light green chrysoprase lined across the top to make it glow. Walking on top of it will emit glow particles. You’ll also start to find most of the mod’s flora start to generate commonly in open areas. The flora generation is based off node-power,
 
 ***
 
