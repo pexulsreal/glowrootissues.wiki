@@ -8,6 +8,9 @@ Besides the vines, there are 10 new flowers, 2 new grass/tall grass blocks, and 
 
 ![image](https://github.com/user-attachments/assets/40047d20-cbe6-4a8d-a00a-a191a804b7c9)
 
+***
+
+# Node-Power
 Every flora-type block, (including everything that was mentioned above,) while being great decoration blocks or ways to light up areas, have a second use. Using a **Glowroot Node, (,)** you may convert all of the flora into **Chrysoprase Crystals, (.)** By right clicking with any flora-type block onto a Glowroot Node, it will add a certain amount of **"node-power,"** (shift right-click to see the power amount.) Each flora block can vary in the amount of node-power it applies to a Glowroot Node, from levels **1-3.** The sound produced by right clicking on the node will increase in volume depending on the node-power of the flora block. A list of the flora's node power can be seen below:
 
 * **1. Node Power of one:** Glowroot Vines, Glowroot Grass, Glowroot Tall Grass, Glowroot Fern, Glowroot Astilbes, Glowroot Petals, Glowroot Poppy.
