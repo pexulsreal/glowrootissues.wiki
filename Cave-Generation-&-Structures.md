@@ -38,6 +38,7 @@ Starting off with Nodes, being the most common Facility structure to find. It’
 ![image](https://github.com/user-attachments/assets/ac0fe2ff-02fd-4c9b-801f-5c84beabedba)
 
 Forgeries are larger structures, resembling a slight similarity to Nodes, with a similar design on the surface. Each forgery could be easily spotted due to the large cannisters of Unpure Chrysoprase that stick out of the ground. Each forgery has a small stairway entrance, leading to a small room, consisting of a Glowroot Machine. Each forgery has two alarms to the side of the entrance, so be careful when entering. To the sides of the room it has two of the cannisters leading from the surface that charge the machine. There are also a few rooted-wood tables to the sides of the room, and some Glowroot Carts with loot. In the top right corner of the forgery room is a small vent leading to a basement underneath the machine, with another cart, and a chained block of Pure Chrysoprase.
+
 ![image](https://github.com/user-attachments/assets/c1095e06-e8b7-49d9-8381-4ef11a0368a4)
 
 ## Research Facilities
@@ -45,5 +46,6 @@ Forgeries are larger structures, resembling a slight similarity to Nodes, with a
 ![image](https://github.com/user-attachments/assets/aa33ef17-8b8d-4bc5-a33f-980f544b6f3e)
 
 Research Facilities are the most difficult structure to locate, as they blend into the ground. They can mainly be depicted by the two front entrances, which require a Artificial-1 key to open the doors. The top of the facility has a small chrysoprase chunk, which, inside the facility, expands massively, revealing the true size of the crystal formation. Surrounding the chunk on the inside are a few flat grates, used to walk around the room. Theres a few carts with loot along the walls, some decoration with Chrysoprase buikding blocks, a rooted wood table, and a Glowrooted rune. A small ladder next to the chrysoprase building blocks leads to underneath the panels and to the edge of the crystal chunk. Another small secret vent can be found there, leading to a small ruined room, dedicated to one piece of Glowroot TNT, held together by chains. There’s another rooted wood table covered by rubble, and another cart with loot inside.
+
 ![image](https://github.com/user-attachments/assets/c225991a-1c49-45b1-a3f2-b2f8b553808b)
 
