@@ -1,7 +1,7 @@
 The main attraction of the mod, obviously, is the ome and only new overworld cave-biome, the Glowroot caves.
 
 # Glowroot Caves
-
+![image](https://github.com/user-attachments/assets/6f85af70-ede7-4df4-8a4d-97846f76dfaf)
 The Glowroot caves generate in somewhat rare instances, similar to lush caves. However, the caves themselves can be very large in range, and expand for multiple chunks. You’re more likely to find them beneath regular biomes, like forests and plains, as well as under ocean biomes. It usually starts generating around Y=30, and can sometimes be spotted via large ravines on the surface.
 
 If mining underground nearby a Glowroot cave biome, you’ll be able to determine by large chunks of glowroot stone that replaces the regular stone. These large glowroot stone chunks generate more commonly in deepslate level.
