@@ -17,10 +17,12 @@ There are two natural structures that spawn within the biome as of 1.0.8.3: Root
 
 ## Rooted Garlands
 ![image](https://github.com/user-attachments/assets/1f3d02f8-3205-4cac-a8a5-69490662598c)
+
 Rooted Garlands are depictable by these large rings of rooted wood that burst out of the ground and back in, forming a sort of semi-spherical pattern on the surface. There are three main variations, differing in rotation, shape, and size. The actual garland uses both Rooted Wood and Rooted Log blocks, as well as some Pure Glowroot blocks on the top. The garland itself actuallly connects beneath the ground, supplying players with more Rooted wood.
 
 ## Chrysoprase Chunks
 ![image](https://github.com/user-attachments/assets/8d6c673c-d951-4e9d-aaf6-03a787ab4908)
+
 Chrysoprase Chunks are small formations found within the cave that consist of Blocks of Chrysoprase, Budding Chrysoprase, and 4 variating stages of budded Chrysoprase crystal blocks. There are three main variations, each having different shapes, sizes, and budding crystals on them. The chunk is burried slightly into the ground, allowing for multiple blocks of Chrysoprase to be used by the player for progression.
 
 ***
@@ -29,16 +31,19 @@ Now, moving onto the Facility structures. There are currently three facilitated 
 
 ## Nodes
 ![image](https://github.com/user-attachments/assets/10fd9cf9-a65d-4480-b85a-d356ae40e674)
+
 Starting off with Nodes, being the most common Facility structure to find. It’s relatively difficult to spot due to its small 3x3 size, and it’s blend into the colors of the wall. The structure itself is fairly simple, being a Glowroot Node built into the ground, along with some nice building blocks to make it pretty. Beneath the Glowroot Node are about 10 blocks of Unpure Chrysoprase, acting as a very useful start for early progression.
 
 ## Forgeries
 ![image](https://github.com/user-attachments/assets/ac0fe2ff-02fd-4c9b-801f-5c84beabedba)
+
 Forgeries are larger structures, resembling a slight similarity to Nodes, with a similar design on the surface. Each forgery could be easily spotted due to the large cannisters of Unpure Chrysoprase that stick out of the ground. Each forgery has a small stairway entrance, leading to a small room, consisting of a Glowroot Machine. Each forgery has two alarms to the side of the entrance, so be careful when entering. To the sides of the room it has two of the cannisters leading from the surface that charge the machine. There are also a few rooted-wood tables to the sides of the room, and some Glowroot Carts with loot. In the top right corner of the forgery room is a small vent leading to a basement underneath the machine, with another cart, and a chained block of Pure Chrysoprase.
 ![image](https://github.com/user-attachments/assets/c1095e06-e8b7-49d9-8381-4ef11a0368a4)
 
 ## Research Facilities
 ![image](https://github.com/user-attachments/assets/d3630ee1-b24a-47e0-9388-0fcc125d5bf9)
 ![image](https://github.com/user-attachments/assets/aa33ef17-8b8d-4bc5-a33f-980f544b6f3e)
+
 Research Facilities are the most difficult structure to locate, as they blend into the ground. They can mainly be depicted by the two front entrances, which require a Artificial-1 key to open the doors. The top of the facility has a small chrysoprase chunk, which, inside the facility, expands massively, revealing the true size of the crystal formation. Surrounding the chunk on the inside are a few flat grates, used to walk around the room. Theres a few carts with loot along the walls, some decoration with Chrysoprase buikding blocks, a rooted wood table, and a Glowrooted rune. A small ladder next to the chrysoprase building blocks leads to underneath the panels and to the edge of the crystal chunk. Another small secret vent can be found there, leading to a small ruined room, dedicated to one piece of Glowroot TNT, held together by chains. There’s another rooted wood table covered by rubble, and another cart with loot inside.
 ![image](https://github.com/user-attachments/assets/c225991a-1c49-45b1-a3f2-b2f8b553808b)
 
