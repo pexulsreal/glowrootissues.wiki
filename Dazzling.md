@@ -1,1 +1,7 @@
-unedited
+Dazzling is one of the new and only custom effects added within the mod. Based on the concept art from the 2020 Minecraft glow squid mob vote, and how originally, glow squids could supposedly "hypnotize" players, this effect intends to reinterpret that idea. 
+
+![image](https://github.com/user-attachments/assets/19def3c0-1ae0-4bf7-9388-c47f4c781148)
+
+When getting the Dazzling effect, your screen will appear with a large aquamarine colored overlay, that as the effect ticks down to 0, will slowly fade out. Once it reaches 0, and the effect ends, the overlay will disappear.
+
+This new effect can be obtained in a variety of ways.
