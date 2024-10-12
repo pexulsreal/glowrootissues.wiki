@@ -4,4 +4,4 @@ Dazzling is one of the new and only custom effects added within the mod. Based o
 
 When getting the Dazzling effect, your screen will appear with a large aquamarine colored overlay, that as the effect ticks down to 0, will slowly fade out. Once it reaches 0, and the effect ends, the overlay will disappear.
 
-This new effect can be obtained in a variety of ways.
+This new effect can be obtained in a variety of ways, ranging from just looking at glow squids, (a new vanilla-changing feature,) or throwing/using any of the Glowroot items, such as Glowbangs or Prisms.
