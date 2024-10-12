@@ -16,3 +16,8 @@ One main mechanic is to utilize a drill head. Equipping a Golem with a drill hea
 When the drill for the golem is activated, wherever you move the golem's head, (by moving your cursor around,) will break the blocks it faces. It mines usually around 2-3 blocks ahead of the direction its facing. Do note that this means you can't get every block, as the golem is unable to look directly up or down. The drill has a limit of 5000 blocks, so after such, it will break, and you will have to replace it.
 
 When right clicking with Chrysoprase dust, the Glowroot Golem will receive a temporary speed boost. Rather than just giving it the speed potion effect, it will have it's speed attribute naturally increased, and will slowly decrease down back to normal, rather than being constant. The golem's attack damage and knockback are also increased. Glowroot Golems with drill-heads will also have increased mining range.
+
+# Glowroot Quadcopter
+![image](https://github.com/user-attachments/assets/6ae98bf9-174e-4fed-b854-b05cc80ae5c9)
+
+Glowroot Quadcopters are a new hostile mob found only within the Glowroot Caves. It spawns very rarely, and can be difficult to come across when venturing.
