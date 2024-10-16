@@ -8,4 +8,4 @@ This new effect can be obtained in a variety of ways, ranging from just looking 
 
 For those who think it can be too hurtful for their eyes, you can change the effect's intensity with the /gamerule dazzledopacity. Higher values make the overlay more transparent.
 
-Regular mobs/entities, instead of just having the dazzling overlay as a player would, also have their entire AI temporarily disabled until the effect ends. Some mobs can prevent being affected by dazzling under the glowroot:cantbedazzled tag.
+Regular mobs/entities, instead of just having the dazzling overlay as a player would, also have their entire AI temporarily disabled until the effect ends. Some mobs can prevent being affected by dazzling under the `glowroot:cantbedazzled` tag.
