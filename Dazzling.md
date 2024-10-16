@@ -1,4 +1,4 @@
-Dazzling is one of the new and only custom effects added within the mod. Based on the concept art from the 2020 Minecraft glow squid mob vote, and how originally, glow squids could supposedly "hypnotize" players, this effect intends to reinterpret that idea. 
+Dazzling is one of the new custom effects added within the mod. Based on the concept art from the 2020 Minecraft glow squid mob vote, and how originally, glow squids could supposedly "hypnotize" players, this effect intends to reinterpret that idea. 
 
 ![image](https://github.com/user-attachments/assets/19def3c0-1ae0-4bf7-9388-c47f4c781148)
 
