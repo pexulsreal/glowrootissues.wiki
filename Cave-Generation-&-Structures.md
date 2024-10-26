@@ -3,11 +3,17 @@ The main and most important addition within the Glowroot Mod, the new world gene
 ![image](https://github.com/user-attachments/assets/6f85af70-ede7-4df4-8a4d-97846f76dfaf)
 The Glowroot caves generate in somewhat rare instances, similar to lush caves. However, the caves themselves can be very large in range, and expand for multiple chunks. You’re more likely to find them beneath regular biomes, like forests and plains, as well as under ocean biomes. It usually starts generating around Y=30, and can sometimes be spotted via large ravines on the surface.
 
-If mining underground nearby a Glowroot cave biome, you’ll be able to determine by large chunks of glowroot stone that replaces the regular stone. These large glowroot stone chunks generate more commonly in deepslate level.
+If mining underground nearby a Glowroot cave biome, you’ll be able to determine by large chunks of glowroot stone that replaces the regular stone. These large glowroot stone chunks generate more commonly in deepslate level. Usually the radius of these chunks can range from 6 blocks, to 12.
 
 When entering the actual biome, the music’s ambient sounds will automatically play, offering a eerie contrast to the brightness of the cave itself. 
 
 In more large open areas of the biome, you’ll be able to come across glowrooted stone, a copy of glowroot stone with light green chrysoprase lined across the top to make it glow. Walking on top of it will emit glow particles. You’ll also start to find most of the mod’s flora start to generate commonly in open areas. The flora generation is based off [node-power](https://github.com/pexulsreal/glowrootissues/wiki/Flowers-&-Flora#node-power).
+
+The main flora, being Glowroot Vines, generates along the roof within the caves. It can generate up to a maximum vertical distance of 5 blocks max, and usually they generate in large, grouped chunks, rather than being spread throughout the entire biome. These generate relatvely frequently, being found in almost every chunk.
+
+Within the biome, you can sometimes spot small piles of Glowroot Leaf/Petal blocks littered along the ground. These small bushes generate around 1-2 times per 1-2 chunks.
+
+Along with the occasional leaf bushes, you can find small water pools/lakes within the caves. They're noticeable via the surrounding border being only formed with Glowroot Stone, rather than it being Glowrooted Stone. these generate less frequently, being once every 2-3 chunks.
 
 ***
 
