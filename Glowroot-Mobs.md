@@ -21,3 +21,9 @@ When right clicking with Chrysoprase dust, the Glowroot Golem will receive a tem
 ![image](https://github.com/user-attachments/assets/6ae98bf9-174e-4fed-b854-b05cc80ae5c9)
 
 Glowroot Quadcopters are a new hostile mob found only within the Glowroot Caves. It spawns very rarely, and can be difficult to come across when venturing.
+
+# Glowroot Hermit
+
+# Glowroot Zombie
+
+
