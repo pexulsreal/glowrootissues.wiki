@@ -20,6 +20,7 @@ Along with the occasional leaf bushes, you can find small water pools/lakes with
 Theres a few structures that generate within the cave, being seperated into two categories: Natural structures, and Facilities. (Do note that these structures CANNOT be found via /locate. Reccomemded to use /place feature in order to get a good look at the structures. Make sure the placement conditions are similar to how they are placed naturally.)
 
 There are two natural structures that spawn within the biome as of 1.0.8.3: Rooted Garlands, and Chrysoprase Chunks.
+_(NOTE THAT MOST OF THE PICTURES BELOW WERE TAKEN IN A GLOWROOT-ONLY WORLD.)_
 
 ## Rooted Garlands
 ![image](https://github.com/user-attachments/assets/1f3d02f8-3205-4cac-a8a5-69490662598c)
