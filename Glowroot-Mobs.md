@@ -20,7 +20,11 @@ When right clicking with Chrysoprase dust, the Glowroot Golem will receive a tem
 # Glowroot Quadcopter
 ![image](https://github.com/user-attachments/assets/6ae98bf9-174e-4fed-b854-b05cc80ae5c9)
 
-Glowroot Quadcopters are a new hostile mob found only within the Glowroot Caves. It spawns very rarely, and can be difficult to come across when venturing.
+Glowroot Quadcopters are a new hostile mob found only within the Glowroot Caves. It spawns rarely, and can be difficult to come across when wandering in a cave. It's the only mob included in the mod that can fly. Its entirely hostile, and can not be tamed.
+
+Glowroot Quadcopters naturally have a health of (), drop ()xp, and fly around very slowly, atleast when not having a target. 
+
+When you get into a nearby 12 block radius of a Glowroot Quadcopter, it will target onto you. It will fly over towards you, and be displaced on top of you by a varying distance, (meaning it will float above from where your standing.) It will continue to follow you, even if you move. On random tick, it will slowly start to charge-up, and after 50 ticks, release a Glowbang projectile downwards, aiming towards the player. It will take a short amount of time after releasing the Glowbang for the ability to be re-used again.
 
 # Glowroot Hermit
 
