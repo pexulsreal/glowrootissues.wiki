@@ -9,4 +9,4 @@ The music disc, called "Subject #5 Record," acts as a recording for a scenario r
 
 # Ambience
 
-The ambience sounds, being the blaring and loud waves/eerie whooshes within the cave, are marked as ambient sounds, NOT music. Hope this helps with the confusion. (The sound is classified as an ambience sound so that it easily fades in/out when leaving the biome.) This is also not the same as [Photon Synthetisation](https://youtu.be/NshTuVGnqM4?si=ITSS9pT_RwON4jg4), instead being its own sound for the biome.
+The ambience sounds, being the blaring and loud waves/eerie whooshes within the cave, are marked as ambient sounds, NOT music. Hope this helps with the confusion. (The sound is classified as an ambience sound so that it easily fades in/out when leaving the cave's biome.) This is also not the same as [Photon Synthetisation](https://youtu.be/NshTuVGnqM4?si=ITSS9pT_RwON4jg4), instead being its own sound for the caves.
