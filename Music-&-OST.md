@@ -1,7 +1,7 @@
 # OST
 
-Some of Glowroot's music pieces were created by [Nwago](https://www.youtube.com/channel/UCgETXjJIHG-5VlN27GdKc3Q), who's also worked on other mod projects such as [Endertech Infinity](https://modrinth.com/mod/endertech-infinity). They helped me with creating some music tracks for the mod, specifically two, [Photon Synthetisation](https://youtu.be/NshTuVGnqM4?si=ITSS9pT_RwON4jg4), (the biome's casual music,) and [Lightbroken Silhouette](https://youtu.be/8KYzv564UTE?si=pA9N9IN4Gwfnb3MO), (the music disc's background sounds.) The links above are youtube links, but the OST is also on Spotify.
-
+Some of Glowroot's music pieces were created by [Nwago](https://www.youtube.com/channel/UCgETXjJIHG-5VlN27GdKc3Q), who's also worked on other mod projects such as [Endertech Infinity](https://modrinth.com/mod/endertech-infinity). They helped me with creating some music tracks for the mod, specifically two, [Photon Synthetisation](https://youtu.be/NshTuVGnqM4?si=ITSS9pT_RwON4jg4), (the biome's casual music,) and [Lightbroken Silhouette](https://youtu.be/8KYzv564UTE?si=pA9N9IN4Gwfnb3MO), (the music disc's background sounds.) The links above are youtube links, but the OST is also on [Spotify](https://open.spotify.com/album/5NJbsfVtZhR7G4JczSdBmy?si=BknRkYmzRF-9QvfyVAoJWw).
+`<iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/5NJbsfVtZhR7G4JczSdBmy?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
 ## Glowroot Music Disc
 
 ![image](https://github.com/user-attachments/assets/e0a3f818-ed02-4db3-b001-3ab9fb23b7ea)
