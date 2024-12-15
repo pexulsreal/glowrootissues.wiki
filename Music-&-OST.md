@@ -4,7 +4,7 @@ Some of Glowroot's music pieces were created by [Nwago](https://www.youtube.com/
 
 ## Glowroot Music Disc
 
-![image](https://github.com/user-attachments/assets/c50f5e0f-e295-45a1-836b-c083b2f313b2)
+![image](https://github.com/user-attachments/assets/03a30b93-7bf6-427a-9dea-fccc1eb7ab7e)
 
 The music disc, called "Subject #5 Record," acts as a recording for a scenario relating to the mod's underlying lore. In the record, it plays the scenario of a miner being utilized for the hybrid, and Labatory scientists writing notes and information down in the background. The plan backfires, as usual, and the hybrid ends up tearing apart the Labatory. At the end of the music disc, you can hear the hybrid chase down the last scientists, and then the recording ends.
 
