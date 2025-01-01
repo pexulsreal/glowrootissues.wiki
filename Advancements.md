@@ -2,7 +2,7 @@ Throughout Glowroot, there are multiple new advancements. This page goes over ho
 
 # Glowroot
 
-The regular and first advancement. You obtain it when you enter the glowroot caves. 
+The regular and first advancement. You obtain it when you enter the glowroot caves biome. 
 
 Description: "Discover a Glowroot Cave. Use /glowrootinfo for information."
 
